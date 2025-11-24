@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="icon" type="image" href="./download (30).jfif">
+    <style>
+        body {
+
+            background-color: black;
+            background-repeat: no-repeat;
+
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .nav1 {
+            border-radius: 50%;
+            margin-left: 20px;
+        }
+
+        .div1 {
+            margin-left: 500px;
+            margin-top: -60px;
+            color: white;
+        }
+
+        .div2 {
+            margin-left: 610px;
+            margin-top: -50px;
+            color: white;
+        }
+
+        .div3 {
+            margin-left: 730px;
+            margin-top: -52px;
+            color: white;
+        }
+
+        .div4 {
+            margin-left: 840px;
+            margin-top: -52px;
+            color: white;
+        }
+
+        .div1:hover {
+           color: skyblue;
+        }
+
+        .div2:hover {
+            color: skyblue;
+        }
+
+        .div3:hover {
+             color: skyblue;
+        }
+
+        .div4:hover {
+             color: skyblue;
+        }
+
+        .h11 {
+            color: white;
+            margin-top: -260px;
+            font-size: 70px;
+            margin-left: 20px;
+
+        }
+
+        .div5 {
+            font-size: 50px;
+            margin-left: 20px;
+            color: skyblue;
+        }
+
+        p {
+            font-size: 20px;
+            margin-left: 20px;
+            color: skyblue;
+        }
+
+        .div6 {
+            color: white;
+            margin-left: 50px;
+            background-color: red;
+            padding: 7px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            width: 15%;
+            margin-right: -30px;
+            box-shadow: 0px 0px 25px red;
+            border: 2px solid red;
+
+        }
+
+        .div7 {
+            text-align: center;
+            text-shadow: 0px 0px 10px rgb(255, 3, 3);
+            color: white;
+        }
+
+        .div8 {
+            text-align: center;
+            margin-left: -30px;
+            font-size: 25px;
+            text-shadow: 0px 0px 15px red;
+        }
+
+        .div9 {
+            text-align: center;
+            margin-left: -30px;
+            font-size: 25px;
+            text-shadow: 0px 0px 25px red;
+        }
+
+        .div10 {
+            text-align: center;
+            margin-left: -30px;
+            font-size: 25px;
+            text-shadow: 0px 0px 15px red;
+        }
+
+        .nav {
+            text-align: center;
+            text-shadow: 0px 0px 10px rgb(255, 3, 3);
+            color: white;
+        }
+
+        .nav2 {
+
+            transition: 0.4s;
+            border-radius: 8px;
+            width: 180px;
+        }
+
+        .nav3 {
+            border-radius: 5px;
+            transition: 0.4s;
+            width: 180px;
+        }
+
+        .nav4 {
+            background-color: white;
+            border-radius: 5px;
+            transition: 0.4s;
+            width: 170px;
+        }
+
+        .nav5 {
+            display: flex;
+            column-gap: 50px;
+            justify-content: center;
+        }
+
+
+
+        .nav10 {
+            margin-left: 800px;
+            margin-top: -700px;
+        }
+
+
+
+
+        /* header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 40px;
+        background-color: aqua;
+    }
+    nav{
+        width: 60%;
+        display: flex;
+        justify-content: space-between;
+    } */
+        .post {
+            margin-left: 700px;
+            margin-top: 110px;
+
+        }
+
+        .nav3:hover {
+            box-shadow: 0px 20px skyblue;
+            transform: scale(1.10);
+            filter: brightness(1.5) contrast(1.5);
+        }
+
+        .nav2:hover {
+            transform: scale(1.08);
+            filter: brightness(1.5) contrast(1.5);
+        }
+
+        .nav4:hover {
+            transform: scale(1.10);
+            filter: brightness(1.1) contrast(1.3);
+        }
+
+        .nav40 {
+            width: 40%;
+            border: 2px solid black;
+            margin-left: 250px;
+            background-color: white;
+            height: 25px;
+        }
+
+        .nav50 {
+            margin-top: 10px;
+        }
+
+        .nav60 {
+            height: 70px;
+        }
+
+        .nav70 {
+            color: black;
+
+            background-color: skyblue;
+            padding: 7px;
+            border-radius: 10px;
+            width: 15%;
+            margin-top: 40px;
+            margin-left: 370px;
+            box-shadow: 0px 0px 25px skyblue;
+            border: 2px solid skyblue;
+            font-size: 15px;
+        }
+        .nav70:hover{
+             color: black;
+
+            background-color: white;
+            padding: 7px;
+            border-radius: 10px;
+            width: 15%;
+            margin-top: 40px;
+            margin-left: 370px;
+            box-shadow: 0px 0px 25px white;
+            border: 2px solid white;
+            font-size: 15px;
+        }
+        
+
+        .nav20 {
+            margin-left: 70px;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        header {
+            height: 100px;
+            background-color: black;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 5px 5px grey;
+            z-index: 2100000;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- <header>
+        <div class="logo">
+             <img src="download (30).jfif" alt="" width="50px" class="nav1">
+        </div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Skills</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header> -->
+
+    <header id="home">
+        <img src="download (32).jfif" alt="" width="90px" class="nav1" id="home">
+
+
+        <h2 class="div1"><a href="#home">Home</a></h2>
+        <h2 class="div2"><a href="#about">About</a></h2>
+        <h2 class="div3"> <a href="#skill">Skills</a></h2>
+        <h2 class="div4"> <a href="#contact">Contact</a></h2>
+    </header>
+    <div class="post">
+        <img src="download (31).jfif" alt="">
+    </div>
+    <h1 class="h11">Hello,I'm <br>
+        Aman Kumar</h1>
+    <h2 class="div5">Web developer</h2>
+    <p>"The future belongs to those who believe in the beauty of their <br>dreams." </p>
+    <a href="#">
+        <button class="div6">
+            Download CV
+        </button>
+    </a>
+    <hr color="white">
+
+
+    <!-- about code start -->
+    <h1 class="div7" id="about">About me</h1>
+    <p class="div8">Hello I'm Aman kumar I Study in 7th Standard My school is <br> St.little flower matric Hr.Sec School
+    </p>
+    <p class="div9">I'm Intrested in Drawing ,Playing Cricket,I can do very Well Silambam
+        And <br>I have much intrest in Learning Programming
+    </p>
+    <p class="div10">I'm Now learning Front-end Web designing With <br>Html,CSS And JS</p>
+    <!-- about code end -->
+
+    <hr color="white">
+    <!-- Skills code start -->
+    <h1 class="nav" id="skills">Skills</h1>
+    <div class="nav5">
+        <a href="./html.pdf" target="_blank">
+            <img src="download (8).png" alt="" class="nav2">
+        </a>
+        <a href="./css.pdf" target="_blank">
+            <img src="download (11).png" alt="" class="nav3">
+        </a>
+        <a href="./js.pdf" target="_blank">
+            <img src=".//png-javascript-badge-picture-8.png" alt="" class="nav4" width="135px">
+        </a>
+    </div>
+    <!-- Skills code end -->
+    <!-- Contact code start -->
+    <br>
+    <hr color="white">
+    <h1 class="nav" id="contact">Contact</h1>
+    <div class="nav20">
+
+        <div>
+            <input type="text" placeholder="Name" class="nav40" id="name">
+            <small id="name_error"></small>
+        </div>
+        <div>
+            <input type="email" placeholder="Email" class="nav40 nav50" id="mail">
+            <small id="email_error"></small>
+        </div>
+        <div>
+            <input type="text" placeholder="Phone No." class="nav40 nav50" id="phone">
+            <small id="phone_error"></small>
+        </div>
+        <div>
+            <input type="text" placeholder="Message" class="nav40 nav50 nav60">
+        </div>
+        <button class="nav70" style="display: block;" onclick="validation()">Send</button>
+    </div>
+    <br>
+    <!-- Contact code start -->
+    <script>
+
+        function validation() {
+            var n = document.getElementById("name").value;
+            var m = document.getElementById("mail").value;
+            var p = document.getElementById("phone").value;
+            const name_pattern = /^[A-Za-z .]+$/;
+            const email_Pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            const phone_Pattern = "^(\\+\\d{1,3}[- ]?)?\\d{10}$";
+
+            //Name validation
+            if (n == "") {
+                document.getElementById("name_error").textContent = "Name must be filled"
+                document.getElementById("name").style.border = "2px solid red";
+                document.getElementById("name_error").style.color = "red";
+            }
+            else if (!name_pattern.test(n)) {
+                document.getElementById("name_error").textContent = "Alphabets only"
+                document.getElementById("name").style.border = "2px solid red";
+                document.getElementById("name_error").style.color = "red";
+            }
+            else {
+                //document.getElementById("name_error").textContent = "Input Correctuuu..."
+                document.getElementById("name_error").textContent = "";
+                document.getElementById("name").style.border = "2px solid green";
+            }
+
+            //Mail validation
+            if (m == "") {
+                document.getElementById("email_error").textContent = "E-mail must be filled"
+                document.getElementById("mail").style.border = "2px solid red";
+                document.getElementById("email_error").style.color = "red";
+            }
+
+            else if (!email_Pattern.test(m)) {
+                document.getElementById("email_error").textContent = "Must @gmail.com"
+                document.getElementById("mail").style.border = "2px solid red";
+                document.getElementById("email_error").style.color = "red";
+            }
+
+            else {
+                //document.getElementById("name_error").textContent = "Input Correctuuu..."
+                document.getElementById("email_error").textContent = "";
+                document.getElementById("mail").style.border = "2px solid green";
+            }
+
+            if (p == "") {
+                document.getElementById("phone_error").textContent = "Phone number must be filled out"
+                document.getElementById("phone").style.border = "2px solid red";
+                document.getElementById("phone_error").style.color = "red";
+            }
+
+            else if (!email_Pattern.test(m)) {
+                document.getElementById("phone_error").textContent = "only numbers allowed"
+                document.getElementById("phone").style.border = "2px solid red";
+                document.getElementById("phone_error").style.color = "red";
+            }
+
+            else {
+                //document.getElementById("name_error").textContent = "Input Correctuuu..."
+                document.getElementById("phone_error").textContent = "";
+                document.getElementById("phone").style.border = "2px solid green";
+            }
+        }
+
+    </script>
+</body>
+
+</html>
